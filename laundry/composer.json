@@ -1,0 +1,11 @@
+{
+    "name": "laundry/laundrysync",
+    "require": {
+        "cboden/ratchet": "^0.4.4"
+    },
+    "config": {
+        "platform": {
+            "php": "8.0.30"
+        }
+    }
+}
